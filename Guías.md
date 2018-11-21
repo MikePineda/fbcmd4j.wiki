@@ -1,6 +1,6 @@
 # Clonar el repositorio
 
-* git clone https://github.com/DavidServn/fbcmd4j.git
+* git clone https://github.com/MikePineda/fbcmd4j.git
 
 # Configuración de las propiedades
 Dentro del archivo fbcmd4j.properties se puede modificar la configuración de la conexión al API de Facebook
